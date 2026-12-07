@@ -1,0 +1,29 @@
+# Python caches and compiled files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv*/
+facedetection/
+
+# Local secrets and tool configuration
+.env
+.env.*
+opencode.json
+
+# Archives and temporary files
+*.zip
+tempCodeRunnerFile.py
+*.log
+
+# Local calibration and generated data
+baselines/
+
+
+# Coverage output
+.coverage
+.coverage.*
+htmlcov/
